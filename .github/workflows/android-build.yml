@@ -34,14 +34,14 @@ jobs:
           gradle-version: '8.9'
 
       - name: Verify project
-        run: python3 project_node_android/tools/verify_project.py
+        run: python3 tools/verify_project.py
 
       - name: Build APK
-        run: gradle -p project_node_android assembleDebug
+        run: gradle assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: PROJECT-NODE-APK
-          path: project_node_android/app/build/outputs/apk/debug/*.apk
+          path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
