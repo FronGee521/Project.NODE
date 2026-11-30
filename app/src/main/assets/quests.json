@@ -1,0 +1,74 @@
+{
+  "quests": [
+    {
+      "id": "feed_3",
+      "text": "Feed the planet 3 times",
+      "type": "feed",
+      "target": 3,
+      "reward": 20
+    },
+    {
+      "id": "clean_2",
+      "text": "Clean the planet 2 times",
+      "type": "clean",
+      "target": 2,
+      "reward": 18
+    },
+    {
+      "id": "console_stat",
+      "text": "Run /stat in terminal",
+      "type": "console",
+      "target": 1,
+      "reward": 15
+    },
+    {
+      "id": "earn_50",
+      "text": "Earn 50 credits",
+      "type": "credits",
+      "target": 50,
+      "reward": 25
+    },
+    {
+      "id": "treat_1",
+      "text": "Use an antivirus",
+      "type": "antivirus",
+      "target": 1,
+      "reward": 22
+    },
+    {
+      "id": "open_terminal",
+      "text": "Open the terminal",
+      "type": "terminal_open",
+      "target": 1,
+      "reward": 10
+    },
+    {
+      "id": "flip_1",
+      "text": "Rotate the planet",
+      "type": "flip",
+      "target": 1,
+      "reward": 12
+    },
+    {
+      "id": "shake_1",
+      "text": "Disperse dust by shaking",
+      "type": "shake",
+      "target": 1,
+      "reward": 15
+    },
+    {
+      "id": "feed_5",
+      "text": "Feed the planet 5 times",
+      "type": "feed",
+      "target": 5,
+      "reward": 30
+    },
+    {
+      "id": "clean_4",
+      "text": "Clean the planet 4 times",
+      "type": "clean",
+      "target": 4,
+      "reward": 28
+    }
+  ]
+}
